@@ -1,0 +1,6 @@
+Deal Record ID,Expected Open Pipeline Amount,Issue,Repeated Amount Impact
+100001,25000,repeated_amount,50000
+100002,25000,ok,0
+100003,30000,conflicting_amount,
+100004,18000,missing_amount,
+100005,0,ok,0

@@ -1,0 +1,6 @@
+Record ID,Deal Name,Pipeline,Deal Stage,Amount,Create Date,Close Date,Deal Owner,Associated Contact IDs
+100001,Bluebird renewal,Sales Pipeline,Contract Sent,25000,2025-01-10,2025-03-31,Avery Quinn,1;2;3
+100002,Silver Pine expansion,Sales Pipeline,Qualified to Buy,25000,2025-01-13,2025-04-15,Jordan Vale,
+100003,Red Finch rollout,Sales Pipeline,Presentation Scheduled,30000,2025-01-15,2025-04-30,Morgan Reed,2;3
+100004,Juniper pilot,Sales Pipeline,Appointment Scheduled,18000,2025-02-02,2025-05-01,Riley Hart,4
+100005,Cedar Grove onboarding,Sales Pipeline,Closed Won,40000,2025-01-07,2025-02-20,Avery Quinn,4

@@ -1,0 +1,3 @@
+# Faker makes the names. pandas puts the records into CSVs.
+Faker==37.12.0
+pandas==2.3.3
